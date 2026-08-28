@@ -1,4 +1,10 @@
-# Ejercicios introductorios a Prolog
+# TP 2 - Paradigma Lógico
+
+## Prolog
+
+[SWI-Prolog](https://www.swi-prolog.org/)
+
+[Learn Prolog Now](https://lpn.swi-prolog.org/lpnpage.php?pageid=online)
 
 ## Ejercicio 1: Pertenencia
 
